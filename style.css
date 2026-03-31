@@ -1,0 +1,31 @@
+body {
+    font-size: 15pt
+}
+.px20{
+    margin-bottom: 30px;
+}
+h3{
+    margin-left: 20px;
+}
+p {
+    margin-left: 20px;
+}
+.botão{
+    margin-left: 35%;
+    background: black;
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+.botão:over{
+    background: #323233;
+}
+.img1 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
